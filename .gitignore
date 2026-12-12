@@ -1,0 +1,5 @@
+node_modules
+built
+.pxt
+pxt_modules
+generar_docs.py
